@@ -1,47 +1,41 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=F0C808&center=true&vCenter=true&random=false&width=640&lines=Khrisna+Al+Akbar;Backend+Developer+%E2%80%A2+Embedded+Systems;Learning+Rust" alt="Typing SVG" />
-</div>
+# Halo, saya Khrisna 👋
 
-## <img src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/icons/user.svg" width="22" height="22" /> Tentang Saya
+Pelajar yang sedang mendalami teknologi, dengan fokus utama di **backend development**. Saya juga tertarik pada embedded systems, web, dan AI/ML.
 
-<img src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/icons/book-open.svg" width="18" height="18" /> Siswa kelas IX Digital **MTs Negeri 1 Trenggalek**, diterima di kelas X **RPL, SMK Telkom Malang**
+Saya membangun proyek dengan bantuan AI: merancang arah, mengelola workflow, dan memeriksa hasilnya.
 
-<img src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/icons/server.svg" width="18" height="18" /> Fokus di **Backend Development** dan **Embedded Systems Engineering**
+## 🛠️ Tech Stack yang Dipelajari
 
-<img src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/icons/cpu.svg" width="18" height="18" /> Sedang mempelajari **Rust**
+**Backend & AI/ML**
 
-<img src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/icons/target.svg" width="18" height="18" /> Target: membangun sistem yang cepat, andal, dan dekat dengan hardware
+[![Backend & AI/ML](https://skillicons.dev/icons?i=nodejs,rust,python)](https://skillicons.dev)
 
-## <img src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/icons/code.svg" width="22" height="22" /> Tech Stack
+**Web**
 
-### <img src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/icons/layers.svg" width="18" height="18" /> Bahasa Pemrograman
+[![Web](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-FF9F1C?style=flat-square&logo=python&logoColor=000000" alt="Python" />
-  <img src="https://img.shields.io/badge/Rust-FE5F55?style=flat-square&logo=rust&logoColor=000000" alt="Rust" />
-</p>
+**Embedded & Server**
 
-### <img src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/icons/terminal.svg" width="18" height="18" /> Backend & Embedded
+[![Embedded & Server](https://skillicons.dev/icons?i=cpp,debian)](https://skillicons.dev)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-2EC4B6?style=flat-square&logo=mongodb&logoColor=000000" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=FFFFFF" alt="Arduino" />
-  <img src="https://img.shields.io/badge/Git-F0C808?style=flat-square&logo=git&logoColor=000000" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-4EA5D9?style=flat-square&logo=linux&logoColor=000000" alt="Linux" />
-</p>
+## 🔧 Proyek Aktif
 
-## <img src="https://cdn.jsdelivr.net/npm/feather-icons@4.29.2/dist/icons/mail.svg" width="22" height="22" /> Kontak
+### CCDI (Customable Capacitor Discharge Ignition)
 
-<p align="center">
-  <a href="mailto:khrisnaalakbar159@gmail.com">
-    <img src="https://img.shields.io/badge/khrisnaalakbar159@gmail.com-FE5F55?style=flat-square&logo=gmail&logoColor=000000" alt="Email" />
-  </a>
-</p>
+Pengapian dengan timing yang dapat dikonfigurasi untuk Yamaha Mio Smile (5TL).
 
-<div align="center">
-  <blockquote>
-    <b><i>"Code. Break. Fix. Repeat."</i></b>
-  </blockquote>
-</div>
+- **Kontroler:** ESP32 dual-core (satu core untuk pengapian, satu untuk WiFi dan dashboard web lokal)
+- ✅ Sinyal pulser bersih dan siap dibaca
+- 🎯 Target berikutnya: percikan busi dari sumber 12 V DC
+- 🔬 Sedang diriset: generator tegangan tinggi
+
+## 🎯 Tujuan
+
+- Menambah pengetahuan dan prestasi lewat proyek serta kompetisi
+- Menyusun tech stack standar untuk ekosistem proyek sendiri
+- Berkontribusi pada ilmu pengetahuan
+
+## 📫 Temukan Saya
+
+[![GitHub](https://img.shields.io/badge/GitHub-khrisnaalakbar-181717?style=for-the-badge&logo=github)](https://github.com/khrisnaalakbar)
