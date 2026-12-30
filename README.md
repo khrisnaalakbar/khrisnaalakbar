@@ -1,6 +1,6 @@
 # Halo, saya<br>Khrisna Al Akbar
 
-Pelajar yang sedang mendalami teknologi, dengan fokus utama di **backend development**. Saya juga tertarik pada embedded systems, web, dan AI/ML.
+Saya seorang pelajar yang memiliki minat di bidang teknologi, dengan fokus utama pada **backend development**. Saya juga tertarik pada embedded systems, web development, dan AI/ML.
 
 Saya membangun proyek dengan bantuan AI: merancang arah, mengelola workflow, dan memeriksa hasilnya.
 
@@ -26,8 +26,8 @@ Saya membangun proyek dengan bantuan AI: merancang arah, mengelola workflow, dan
 ## Tujuan
 
 - Menambah pengetahuan dan prestasi lewat proyek serta kompetisi
-- Menyusun tech stack standar untuk ekosistem proyek sendiri
 - Berkontribusi pada ilmu pengetahuan
+- Menjadi lebih baik dari kemarin
 
 ## Temukan Saya
 
