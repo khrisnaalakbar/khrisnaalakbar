@@ -17,7 +17,6 @@ Saya membangun proyek dengan bantuan AI: merancang arah, mengelola workflow, dan
 **Embedded & Server**
 
 [![Embedded & Server](https://skillicons.dev/icons?i=cpp,debian)](https://skillicons.dev)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 
 ## 🔧 Proyek Aktif
 
