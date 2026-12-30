@@ -32,3 +32,5 @@ Saya membangun proyek dengan bantuan AI: merancang arah, mengelola workflow, dan
 ## Temukan Saya
 
 [![GitHub](https://img.shields.io/badge/GitHub-khrisnaalakbar-181717?style=for-the-badge&logo=github)](https://github.com/khrisnaalakbar)
+
+[![Gmail](https://img.shields.io/badge/Gmail-khrisnaalakbar159%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khrisnaalakbar159@gmail.com)
